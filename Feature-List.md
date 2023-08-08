@@ -33,6 +33,7 @@
 * Logged in user who have purchased a product can leave a review 
 * An authenticated user can edit a review 
 * An authenticated user can delete a review 
+# Users can view all the product reviews on product detail page
 
 
 ## Favorite
