@@ -1,6 +1,19 @@
 ## User Auth
 * Users can sign up, sign in, log out
 
+
+## Shop
+* Logged in users can create a shop
+* Users can see the shop detail information
+* The shop owner is able to update the shop detail information
+* The shop owner is able to remove the shop
+
+## Product 
+* An authenticated user(shop owner) can post a product to sell
+* Users can see all products which are posted by a specific shop
+* An authenticated user(shop owner) can delete a product
+* An authenticated user(shop owner) can modify product detail information
+
 ## Shopping cart 
 * Logged in user is able to see all the products, and can add products in the shopping cart
 * Logged in user is able to view all the items in their cart.
@@ -22,18 +35,6 @@
 * An authenticated user can delete a review 
 * Users can view all the product reviews on product detail page
 
-
-## Shop
-* Logged in users can create a shop
-* Users can see the shop detail information
-* The shop owner is able to update the shop detail information
-* The shop owner is able to remove the shop
-
-## Product 
-* An authenticated user(shop owner) can post a product to sell
-* Users can see all products which are posted by a specific shop
-* An authenticated user(shop owner) can delete a product
-* An authenticated user(shop owner) can modify product detail information
 
 ## Favorite
 * Logged in users can like a product
