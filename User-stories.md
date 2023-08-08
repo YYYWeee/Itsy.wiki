@@ -33,7 +33,11 @@
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
 
-## Shop
-* As a logged-in users, I can create a shop.
+### Viewing all products
+- As a logged in or logged out user, I want to view all the products on the site as I scroll down.
+
+
+### Viewing a specific product
+- As a logged in _or_ logged out user, I want to view a specific pin and its associated info and comments.
 
 
