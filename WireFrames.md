@@ -3,10 +3,13 @@
 
 ![splash](https://github.com/YYYWeee/Capstone/assets/63111667/287bce8d-6e44-433a-8f87-180f1d6a51c4)
 ## Sign up
-![signup](https://github.com/YYYWeee/Capstone/assets/63111667/f89e079b-8aab-498f-9536-df2961a83470)
+<img width="350" alt="sign in" src="https://github.com/YYYWeee/Capstone/assets/63111667/84e31e2f-d734-4b5c-9fab-f356f2843737">
 
 ## Log in
-![login](https://github.com/YYYWeee/Capstone/assets/63111667/bd736466-2ca9-4c6e-94f9-c543d4ce220f)
+
+<img width="302" alt="log in" src="https://github.com/YYYWeee/Capstone/assets/63111667/7927d852-7d93-4ff7-a7b3-1ff9cc7fec0a">
+
+
 
 ## Home page
 ![listing](https://github.com/YYYWeee/Capstone/assets/63111667/5ef36fd6-c1d2-4d69-b728-3cd301b03bac)
