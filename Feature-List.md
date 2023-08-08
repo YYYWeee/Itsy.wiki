@@ -1,8 +1,8 @@
-#### User Auth
+### User Auth
 * Users can sign up, sign in, log out
 
 
-### Shop
+## Shop
 * Logged in users can create a shop
 * Users can see the shop detail information
 * The shop owner is able to update the shop detail information
@@ -16,20 +16,20 @@
 
 ### Bonus
 
-### Shopping cart 
+## Shopping cart 
 * Logged in user is able to add products in the shopping cart
 * Logged in user is able to view all the items in their cart
 * Logged in user is able to delete a item in the shopping cart
 * Logged in user is able to change the quantity of the cart items 
 
 
-### Order 
+## Order 
 * Logged in user is able to cancel a order
 * Logged in user is able to modify the order
 * Logged in user is able to view the order detail
 
 
-### Review
+## Review
 * Logged in user who have purchased a product can leave a review 
 * An authenticated user can edit a review 
 * An authenticated user can delete a review 
