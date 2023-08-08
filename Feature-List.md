@@ -1,12 +1,38 @@
+### User Auth
+* Users can sign up, sign in, log out
+
+
+### Shop
+* Logged in users can create a shop
+* Users can see the shop detail information
+* The shop owner is able to update the shop detail information
+* The shop owner is able to remove the shop
+
+## Product 
+* An authenticated user(shop owner) can post a product to sell
+* Users can see all products which are posted by a specific shop
+
+### Bonus
+
+### Shopping cart 
+* Logged in user is able to add products in the shopping cart
+* Logged in user is able to view all the items in their cart
+* Logged in user is able to delete a item in the shopping cart
+* Logged in user is able to change the quantity of the cart items 
+
+
 ### Order 
-* User is able to place an order
-* User is able to cancel the order
-* User is able to modify the order
-* User is able to view the order
+* Logged in user is able to cancel a order
+* Logged in user is able to modify the order
+* Logged in user is able to view the order detail
 
 
-### Shopping cart
-* User is able to add products in the shopping cart
-* User is able to delete a item in the shopping cart
-* User able to place a order
-* 
+### Review
+* Logged in user who have purchased a product can leave a review 
+* An authenticated user can edit a review 
+* An authenticated user can delete a review 
+
+
+## Favorite
+* Logged in users can like a product
+* Logged in users can unlike a product
