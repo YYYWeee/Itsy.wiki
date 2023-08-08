@@ -1,4 +1,4 @@
-### User Auth
+#### User Auth
 * Users can sign up, sign in, log out
 
 
@@ -11,6 +11,8 @@
 ## Product 
 * An authenticated user(shop owner) can post a product to sell
 * Users can see all products which are posted by a specific shop
+* An authenticated user(shop owner) can delete a product
+* An authenticated user(shop owner) can modify product detail information
 
 ### Bonus
 
