@@ -32,12 +32,15 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
-
+## Products & Shopping cart
 ### Viewing all products
 - As a logged in or logged out user, I want to view all the products on the site as I scroll down.
 
 
 ### Viewing a specific product
-- As a logged in _or_ logged out user, I want to view a specific pin and its associated info and comments.
+- As a logged in  logged out user, I want to view a specific product and its associated info and reviews.
+
+
+
 
 
