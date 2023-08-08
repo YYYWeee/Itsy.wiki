@@ -14,7 +14,7 @@
 * An authenticated user(shop owner) can delete a product
 * An authenticated user(shop owner) can modify product detail information
 
-### Bonus
+# Bonus
 
 ## Shopping cart 
 * Logged in user is able to add products in the shopping cart
