@@ -26,4 +26,7 @@
 ## Payment
 ![payment](https://github.com/YYYWeee/Capstone/assets/63111667/724fc6b1-127f-4a98-9c0a-c6613ad03d45)
 
+## Review order page
+
+
 
