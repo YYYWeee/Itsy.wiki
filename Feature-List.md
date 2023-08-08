@@ -1,4 +1,4 @@
-### User Auth
+## User Auth
 * Users can sign up, sign in, log out
 
 
