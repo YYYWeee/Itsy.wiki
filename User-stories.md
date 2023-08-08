@@ -53,7 +53,7 @@
 - After clicking the (`Ship here`) button, user will be redirected to (`review/payment`) page  to fill in credit card information.
 - After clicking the (`Review Your Order`) button, user will be redirected to (`review/purchase`) page to review the order.
 - If everything is right, just click on the (`Place Order`)
--If user want to modify order detail, click on the (`Modify shipping address & payment information`) will redirect to the (`review/shipping`) page.
+- If user want to modify order detail, click on the (`Modify shipping address & payment information`) will redirect to the (`review/shipping`) page.
 
 
 
