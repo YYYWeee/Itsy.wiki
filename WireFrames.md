@@ -23,4 +23,7 @@
 ![address](https://github.com/YYYWeee/Capstone/assets/63111667/ab29bad1-2e4f-4433-9c90-aa9cf2f60692)
 
 
+## Payment
+![payment](https://github.com/YYYWeee/Capstone/assets/63111667/724fc6b1-127f-4a98-9c0a-c6613ad03d45)
+
 
