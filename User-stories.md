@@ -45,18 +45,18 @@
 - As a shop owner I can add items to my shop at (`/your/shop`) ,after click on add button , it pop up a modal
 - As a shop owner I can delete items from my shop at (`/your/shop`)
 - As a shop owner I can modify item detail
-- As a user I can see product detail information at page (`/item/:itemId`) 
+- As a user I can see product detail information at page (`/listings/:productId`) 
 
 
 
 
 ## All Products
 ### Viewing all products
-- As a logged in or logged out user, on page (`\`) I want to view all the products on the site as I scroll down.
+- As a logged in or logged out user, on page (`\listings`) I want to view all the products on the site as I scroll down.
 
 
 ### Viewing a specific product && add to shopping cart
-- As a logged in or logged out user, on page (`/listing/:productId`)  I want to view a specific product and its associated info and reviews.
+- As a logged in or logged out user, on page (`/listings/:productId`)  I want to view a specific product and its associated info and reviews.
 - As a logged in user I can add items to my shopping cart.
 - I can modify quantity and remove items from shopping cart.
 
