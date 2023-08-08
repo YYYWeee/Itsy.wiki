@@ -29,4 +29,6 @@
 ## Review order page
 
 
+<img width="395" alt="Review your order" src="https://github.com/YYYWeee/Capstone/assets/63111667/d21e0ade-d24a-4236-accc-740ae0019117">
+
 
