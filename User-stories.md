@@ -32,14 +32,28 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
-## Products & Shopping cart
+
+## All Products
 ### Viewing all products
-- As a logged in or logged out user, I want to view all the products on the site as I scroll down.
+- As a logged in or logged out user, on page (`\`) I want to view all the products on the site as I scroll down.
 
 
-### Viewing a specific product
-- As a logged in  logged out user, I want to view a specific product and its associated info and reviews.
+### Viewing a specific product && add to shopping cart
+- As a logged in or logged out user, on page (`/listing/:productId`)  I want to view a specific product and its associated info and reviews.
+- As a logged in user I can add items to my shopping cart.
+- I can modify quantity and remove items from shopping cart.
 
+
+
+## Order
+- As a logged in user, click on the shopping cart at top-right corner of the page will redirect user to page (`/cart`) 
+- As a logged in user, on the page (`/cart`), I can modify the item quantity or remove item.
+- As a logged in user, on the page (`/cart`), I can place a order through clicking on (`proceed to checkout`) button.
+- After clicking the button, user will be redirected to (`review/shipping`) page to fill in shipping address.
+- After clicking the (`Ship here`) button, user will be redirected to (`review/payment`) page  to fill in credit card information.
+- After clicking the (`Review Your Order`) button, user will be redirected to (`review/purchase`) page to review the order.
+- If everything is right, just click on the (`Place Order`)
+-If user want to modify order detail, click on the (`Modify shipping address & payment information`) will redirect to the (`review/shipping`) page.
 
 
 
