@@ -14,7 +14,7 @@
 * Logged in user is able to modify the order
 * Logged in user is able to cancel a order
 
-## Bonus
+# Bonus
 
 ## Review
 * Logged in user who have purchased a product can leave a review 
