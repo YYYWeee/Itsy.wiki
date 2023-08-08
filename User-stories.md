@@ -33,6 +33,23 @@
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
 
+
+
+## Shop
+- As a logged in user I can create a store at page (`/your/shop`) 
+- As a shop owner I can modify store name and description.
+- As a shop owner I can remove my store .
+- As a user I can see shop detail information at page (`/shop/:shopId`) 
+
+## Product
+- As a shop owner I can add items to my shop at (`/your/shop`) ,after click on add button , it pop up a modal
+- As a shop owner I can delete items from my shop at (`/your/shop`)
+- As a shop owner I can modify item detail
+- As a user I can see product detail information at page (`/item/:itemId`) 
+
+
+
+
 ## All Products
 ### Viewing all products
 - As a logged in or logged out user, on page (`\`) I want to view all the products on the site as I scroll down.
